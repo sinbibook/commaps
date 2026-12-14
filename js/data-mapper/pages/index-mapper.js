@@ -206,34 +206,15 @@ var IndexMapper = {
 
   // CON1: 핵심메시지 (signature 블록: 타이틀 + 이미지)
   mapCon1Section: function(data) {
-    var sections = data.homepage &&
-                   data.homepage.customFields &&
-                   data.homepage.customFields.pages &&
-                   data.homepage.customFields.pages.index &&
-                   data.homepage.customFields.pages.index.sections;
+    var con1 = HeaderFooterMapper.getCon1Content(data);
 
-    var signature = sections && sections[0] && sections[0].signature;
-
-    // 타이틀 매핑 (signature.title → span.travelFont)
     var titleEl = document.querySelector('.con1 span.travelFont');
-    if (titleEl && signature && signature.title) {
-      titleEl.textContent = signature.title;
-    }
+    if (titleEl) titleEl.textContent = con1.title;
 
-    // 이미지 매핑 (signature.images[isSelected].url)
     var imgEl = document.querySelector('[data-index-con1-image]');
     if (!imgEl) return;
-
-    var images = (signature && signature.images) || [];
-    if (images.length > 0) {
-      var selectedImg = images.find(function(img) { return img.isSelected; });
-      var imageUrl = (selectedImg && selectedImg.url) || (images[0] && images[0].url);
-
-      if (imageUrl) {
-        imgEl.src = imageUrl;
-      } else {
-        ImageHelpers.applyPlaceholder(imgEl);
-      }
+    if (con1.imageUrl) {
+      imgEl.src = con1.imageUrl;
     } else {
       ImageHelpers.applyPlaceholder(imgEl);
     }
