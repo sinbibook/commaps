@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-12-14T03:11:09.428467346Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-12-18T00:38:30.311129713Z",
     "templateType": "trip_l",
     "propertyId": "947a0c9d-0f34-421c-a2a6-973c4e1a5a9e",
     "homepageId": "01a0ad4b-3111-7ca3-859d-9cd934332fb7"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의",
-    "usageGuide": "※ 보호자의 숙박 동의서 제출 시 미성년자(동성) 숙박 가능합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의\n\n[인원추가정보]\n[연령기준]\n- 성인: 7세 이상\n- 아동: 24개월 이상~7세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 10,000원, 유아 무료\n(1박기준/현장결제)\n- 유아(24개월 미만): 무료이나 인원에는 포함\n\n[공용바베큐]\n- 이용 객실: 전객실\n- 이용 장소: 야외테라스\n- 바베큐 형태: 숯불\n- 이용 요금: 2인 기준 20,000원/추가 1인당 5,000원 (1박기준/현장결제)\n- 신청 시간: 17:00~22:00\n- 이용 시간: 17:00~23:00\n- 우천 시: 이용 불가\n- 동계 시: 이용 불가\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 이용 장소: 실내 단독 바베큐\n- 바베큐 형태: 숯불/그릴\n- 이용 요금: 숯불 2인 기준 20,000원/추가 1인당 5,000원/그릴 4인 기준 20,000원 (1박기준/현장결제)\n- 신청 시간: 입실후~퇴실까지\n- 이용 시간: 17:00~23:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 선착순 타임당 1팀만 사용 가능합니다.\n\n[부대시설]\n[공용 라운지]\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 넷플릭스 이용 가능\n※ 개인계정 필요\n\n- 하나로마트 도보 1분 위치\n- 사천해수욕장 도보 10분, 차량 3분 위치\n- 물회마을 인접\n\n[주차장]\n- 주차장 보유\n\n[교통편]\n[승용차 이용시]\n- 지번 주소 : 강원 강릉시 사천면 사천진리 87-3\n- 도로명 주소 : 강원 강릉시 사천면 진리항구길 11\n\n[대중교통 이용시]\n- 강릉역 202-1 버스 승차 강문해변입구 정류장 하차 시티1 버스 승차 사천물회거리 정류장 하차 도보로 6분이동 도착",
+    "usageGuide": "[공지사항]\n※ 보호자의 숙박 동의서 제출 시 미성년자(동성) 숙박 가능합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의\n\n[인원추가정보]\n[연령기준]\n- 성인: 7세 이상\n- 아동: 24개월 이상~7세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n- 유아(24개월 미만): 무료이나 인원에는 포함\n\n[공용바베큐]\n- 이용 객실: 전객실\n- 이용 장소: 야외테라스\n- 바베큐 형태: 숯불\n- 이용 요금: 2인 기준 20,000원/추가 1인당 5,000원 (1박기준/현장결제)\n- 신청 시간: 17:00~22:00\n- 이용 시간: 17:00~23:00\n- 우천 시: 이용 불가\n- 동계 시: 이용 불가\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 이용 장소: 실내 단독 바베큐\n- 바베큐 형태: 숯불/그릴\n- 이용 요금: 숯불 2인 기준 20,000원/추가 1인당 5,000원/그릴 4인 기준 20,000원 (1박기준/현장결제)\n- 신청 시간: 입실후~퇴실까지\n- 이용 시간: 17:00~23:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 선착순 타임당 1팀만 사용 가능합니다.\n\n[부대시설]\n[공용 라운지]\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 넷플릭스 이용 가능\n※ 개인계정 필요\n\n- 하나로마트 도보 1분 위치\n- 사천해수욕장 도보 10분, 차량 3분 위치\n- 물회마을 인접\n\n[주차장]\n- 주차장 보유\n\n[교통편]\n[승용차 이용시]\n- 지번 주소 : 강원 강릉시 사천면 사천진리 87-3\n- 도로명 주소 : 강원 강릉시 사천면 진리항구길 11\n\n[대중교통 이용시]\n- 강릉역 202-1 버스 승차 강문해변입구 정류장 하차 시티1 버스 승차 사천물회거리 정류장 하차 도보로 6분이동 도착",
     "reservationGuide": "※ 보호자의 숙박 동의서 제출 시 미성년자(동성) 숙박 가능합니다.",
     "province": "도/시",
     "city": "시/군/구",
@@ -469,7 +469,7 @@
   "rooms": [
     {
       "id": "cf20ec65-24de-424c-b562-0b23ac47d020",
-      "name": "201호(복층/공동,개별바베큐 우천 동절기 사용 가능)",
+      "name": "201호(공동,개별바베큐 우천 동절기 사용 가능)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n15.00평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,커피포트,와이파이,드라이기,전자레인지,샴푸,바디워시,린스,타월,식탁,OTT",
       "roomInfo": "",
       "usageGuide": "복층형: \r\n- 1층: 거실+주방+화장실1\r\n- 2층: 침대룸(퀸1)\r\n\r\n[인원추가(1박기준/현장결제)]\r\n- 성인(7세 이상~): 1인 20,000원 \r\n- 아동(24개월 이상~7세 미만): 1인 10,000원\r\n- 유아(24개월 미만): 무료이나 인원에는 포함",
@@ -543,7 +543,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a23f15-c76d-7e10-8919-c7478649a6c0",
+              "id": "01a2833c-5b5c-7154-8830-30dc667cbd72",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/5J0ruR9Mzp6s.jpg",
               "sortOrder": 1,
               "description": "",
@@ -553,7 +553,7 @@
           ],
           "interior": [
             {
-              "id": "01a23f15-c76f-702f-a45f-3c2bbbcc06df",
+              "id": "01a2833c-5b5d-71b2-89b1-36028d67e3c1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/tNcYhVxugjZM.jpg",
               "sortOrder": 2,
               "description": "",
@@ -561,7 +561,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c76f-76ca-9f02-d498b1f0c26e",
+              "id": "01a2833c-5b5d-7824-b66e-660264bee65a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/aohJ3mtxiMvb.jpg",
               "sortOrder": 4,
               "description": "",
@@ -569,7 +569,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c76f-7a1b-83d3-0db5f4deed77",
+              "id": "01a2833c-5b5d-7ccf-81f9-ae8382d7efa6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/GCFrlKUDcmnM.jpg",
               "sortOrder": 5,
               "description": "",
@@ -577,31 +577,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c770-701e-8d3f-7a9011a21272",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/Wbw4Ns9eoKFc.jpg",
-              "sortOrder": 6,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c770-75c5-8f07-034cfbcebacf",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/L65GQEk2gB9I.jpg",
-              "sortOrder": 7,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c770-78bf-9dba-57859c27460c",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/jnaQPVuzE4BL.jpg",
-              "sortOrder": 8,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c770-7a19-9699-ef0180f5d4f1",
+              "id": "01a2833c-5b5e-71a0-9291-c1ab3953855c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/r38qLGpcP9u6.jpg",
               "sortOrder": 9,
               "description": "",
@@ -609,7 +585,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c770-7ce8-94cc-3a42dd4b2639",
+              "id": "01a2833c-5b5e-7700-9f74-3f6820d02d5a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/03/FCopb783sdmS.jpg",
               "sortOrder": 10,
               "description": "",
@@ -624,7 +600,7 @@
     },
     {
       "id": "9c92fbe2-5d4a-44e5-8d36-d900f3f379ff",
-      "name": "202호(복층/공동,개별바베큐 우천 동절기 사용 가능)",
+      "name": "202호(공동,개별바베큐 우천 동절기 사용 가능)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n16.00평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,커피포트,와이파이,드라이기,전자레인지,샴푸,바디워시,린스,타월,식탁,OTT",
       "roomInfo": "",
       "usageGuide": "복층형: \r\n- 1층: 거실+주방+화장실1\r\n- 2층: 침대룸(퀸1) + 토퍼(1)\r\n\r\n[인원추가(1박기준/현장결제)]\r\n- 성인(7세 이상~): 1인 20,000원 \r\n- 아동(24개월 이상~7세 미만): 1인 10,000원\r\n- 유아(24개월 미만): 무료이나 인원에는 포함",
@@ -698,7 +674,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a23f15-c9e5-7a76-a790-df98ba60e551",
+              "id": "01a2833e-3b33-7b81-a04d-fc76189494ee",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/zkaGbSNvetoL.jpg",
               "sortOrder": 1,
               "description": "",
@@ -708,7 +684,7 @@
           ],
           "interior": [
             {
-              "id": "01a23f15-c9e6-79e5-99f2-34401cb3e5d1",
+              "id": "01a2833e-3b33-7dbe-bf53-964961e29c7f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/VosewAHGQ8yx.jpg",
               "sortOrder": 2,
               "description": "",
@@ -716,7 +692,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c9e6-7d70-b538-27d8eccc2e1d",
+              "id": "01a2833e-3b33-7deb-9f71-937c211ad0c0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/8ihX1oJNeKZG.jpg",
               "sortOrder": 3,
               "description": "",
@@ -724,15 +700,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c9e6-7eeb-ac2f-25d7051912f0",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/PoDurNUKnpc6.jpg",
-              "sortOrder": 4,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c9e7-7418-9117-4bb5aa49cf5a",
+              "id": "01a2833e-3b33-7e0c-8602-028318e5017b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/kj4eyXUOBz6W.jpg",
               "sortOrder": 5,
               "description": "",
@@ -740,31 +708,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c9e7-7913-a8fa-675e8a0f1546",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/A4XDz3FoJplB.jpg",
-              "sortOrder": 6,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c9e8-707a-b33d-87381a03df67",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/6wMJe5ymNYgZ.jpg",
-              "sortOrder": 7,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c9e8-7614-a0c0-036d46095238",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/iHsnuJRTNUG0.jpg",
-              "sortOrder": 8,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c9e8-77a7-893a-9165f9e91d6f",
+              "id": "01a2833e-3b33-7e32-b0d7-86e38207656b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/9NhK1VQEZXIz.jpg",
               "sortOrder": 9,
               "description": "",
@@ -772,7 +716,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c9e8-7dc4-b1ce-93ca804c65cb",
+              "id": "01a2833e-3b33-7e82-bc26-c4f79082ebae",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/03/WMs8Xaf9m5Le.jpg",
               "sortOrder": 13,
               "description": "",
@@ -787,7 +731,7 @@
     },
     {
       "id": "af152c4b-b4c2-4ffd-94fd-ba92da385a0a",
-      "name": "203호(복층/공동,개별바베큐 우천 동절기 사용 가능)",
+      "name": "203호(공동,개별바베큐 우천 동절기 사용 가능)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n16.00평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,커피포트,와이파이,드라이기,전자레인지,샴푸,바디워시,린스,타월,식탁,OTT",
       "roomInfo": "",
       "usageGuide": "복층형: \r\n- 1층: 거실+주방+화장실1\r\n- 2층: 침대룸(퀸1) + 토퍼(1)\r\n\r\n[인원추가(1박기준/현장결제)]\r\n- 성인(7세 이상~): 1인 20,000원 \r\n- 아동(24개월 이상~7세 미만): 1인 10,000원\r\n- 유아(24개월 미만): 무료이나 인원에는 포함",
@@ -861,9 +805,9 @@
         {
           "thumbnail": [
             {
-              "id": "01a23f15-c954-7b01-8c4f-7717f796d29b",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/aJzr5O8XCGsW.jpg",
-              "sortOrder": 1,
+              "id": "01a2833e-3c56-7801-afcf-2618b9da0d25",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/OCaxWFbVeuXT.jpg",
+              "sortOrder": 2,
               "description": "",
               "isSelected": true,
               "blockId": null
@@ -871,15 +815,7 @@
           ],
           "interior": [
             {
-              "id": "01a23f15-c955-7628-b888-700d4f49f064",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/OCaxWFbVeuXT.jpg",
-              "sortOrder": 2,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c955-7816-b015-fd8d682aa7be",
+              "id": "01a2833e-3c59-744b-a477-38e48a9fe2bb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/1Z2LxE6guJzC.jpg",
               "sortOrder": 3,
               "description": "",
@@ -887,7 +823,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c955-7ec9-a618-deac0e641cb1",
+              "id": "01a2833e-3c59-766a-aa46-867906db17f2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/A2S3mWNezsqH.jpg",
               "sortOrder": 4,
               "description": "",
@@ -895,7 +831,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c956-7260-ab23-51094c51ece3",
+              "id": "01a2833e-3c5d-7bd0-8c28-0190af8f3278",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/OLySWhg3Qw7v.jpg",
               "sortOrder": 5,
               "description": "",
@@ -903,7 +839,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c956-7700-abc2-42d0258b22a3",
+              "id": "01a2833e-3c5d-7f87-9bea-d531093703f4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/ZqE87mHzSkMR.jpg",
               "sortOrder": 6,
               "description": "",
@@ -911,23 +847,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c956-7b1b-874a-34e5246632c1",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/eCVQPizq8A6j.jpg",
-              "sortOrder": 7,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c957-71bc-9524-7eda9dbbfe8f",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/7FGolhdHk4NR.jpg",
-              "sortOrder": 8,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c957-73fe-a5a0-a62fe4d720ed",
+              "id": "01a2833e-3c5e-7120-aaf6-2e24fefbb79c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/uYoS0cvRVjZb.jpg",
               "sortOrder": 9,
               "description": "",
@@ -935,7 +855,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c957-7834-b34e-969b38e2f768",
+              "id": "01a2833e-3c5f-7f98-9102-c9c03e46ea16",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/03/mw4AXH0qsjTg.jpg",
               "sortOrder": 10,
               "description": "",
@@ -950,7 +870,7 @@
     },
     {
       "id": "1b20263c-cebe-465d-96b3-d72cf18f44bf",
-      "name": "301호(복층/공동,개별바베큐 우천 동절기 사용 가능)",
+      "name": "301호(공동,개별바베큐 우천 동절기 사용 가능)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n17.00평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,커피포트,와이파이,드라이기,전자레인지,샴푸,바디워시,린스,타월,식탁,OTT",
       "roomInfo": "",
       "usageGuide": "복층형: \r\n- 1층: 거실+주방+화장실1\r\n- 2층: 침대룸(퀸1 + 싱글1)\r\n\r\n[인원추가(1박기준/현장결제)]\r\n- 성인(7세 이상~): 1인 20,000원 \r\n- 아동(24개월 이상~7세 미만): 1인 10,000원\r\n- 유아(24개월 미만): 무료이나 인원에는 포함",
@@ -1024,7 +944,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a23f15-caa3-7277-b51a-8e2d2f429608",
+              "id": "01a2833e-3ba6-749e-b2a8-dcae64bc6238",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/uH8rs4vZw6PR.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1034,7 +954,7 @@
           ],
           "interior": [
             {
-              "id": "01a23f15-caa4-79d2-ae84-3ff4ed2a3775",
+              "id": "01a2833e-3ba6-7513-b10f-a16653f425d1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/Nm4S9iXJhP0L.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1042,7 +962,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-caa4-7c65-98d9-6d7a8eb18929",
+              "id": "01a2833e-3ba6-7528-b379-7a1b49cc8fa8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/impwnDWY7yhc.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1050,7 +970,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-caa5-7534-9345-04c76e18fd58",
+              "id": "01a2833e-3ba6-75ae-b609-405198624a41",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/rjgE1BTAaUKx.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1058,15 +978,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-caa5-7715-a82c-1cee47f525c0",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/zm40fxrQUWhn.jpg",
-              "sortOrder": 5,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-caa5-7caf-bb7d-e2acc57854a4",
+              "id": "01a2833e-3ba6-75ff-9f19-512f79dfc05b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/baHptUQFnglK.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1074,23 +986,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-caa6-710f-b12d-33ec11fc13b7",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/zpdWYPm4xybX.jpg",
-              "sortOrder": 7,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-caa6-74ea-b05a-7820789a619f",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/IlabLdsQDh0r.jpg",
-              "sortOrder": 8,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-caa6-7913-9414-58b833314174",
+              "id": "01a2833e-3ba6-7621-9c62-cae3f0a1031e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/bU4l3rRxLcPW.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1098,7 +994,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-caa6-7da9-8747-32e8f9c112c7",
+              "id": "01a2833e-3ba6-765b-bace-6dd30228fb8d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/03/5Q8aXqjAdMJZ.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1113,7 +1009,7 @@
     },
     {
       "id": "133d2676-749f-440e-9544-273000a101e9",
-      "name": "302호(복층/공동,개별바베큐 우천 동절기 사용 가능)",
+      "name": "302호(공동,개별바베큐 우천 동절기 사용 가능)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n17.00평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,커피포트,와이파이,드라이기,전자레인지,샴푸,바디워시,린스,타월,식탁,OTT",
       "roomInfo": "",
       "usageGuide": "복층형: \r\n- 1층: 거실+주방+화장실1\r\n- 2층: 침대룸(퀸1 + 싱글1)\r\n\r\n[인원추가(1박기준/현장결제)]\r\n- 성인(7세 이상~): 1인 20,000원 \r\n- 아동(24개월 이상~7세 미만): 1인 10,000원\r\n- 유아(24개월 미만): 무료이나 인원에는 포함",
@@ -1187,7 +1083,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a23f15-c88d-7b92-a578-282138cbccaa",
+              "id": "01a2833f-814b-7b89-9de4-0ad60e548e37",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/HAjMXldSIJgm.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1197,7 +1093,7 @@
           ],
           "interior": [
             {
-              "id": "01a23f15-c891-771f-9e37-34b435fb5286",
+              "id": "01a2833f-814b-7fa0-9ae3-22584d7b0ba4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/HQX34EzaZoMF.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1205,7 +1101,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c891-7b30-8034-eaa8af82d390",
+              "id": "01a2833f-814c-7015-a6ed-c6c4eacf5f3d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/JvZcdhMramOS.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1213,31 +1109,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c891-7f9e-8322-a7371dffd78b",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/Hhx9QvtSuL3w.jpg",
-              "sortOrder": 4,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c892-75b8-b21e-1defc4484276",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/e925lhBxsizD.jpg",
-              "sortOrder": 5,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c892-7939-98d6-f310160aefeb",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/ZMNVPG8UzlaW.jpg",
-              "sortOrder": 6,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a23f15-c892-7c2f-ac1e-4cad635566a3",
+              "id": "01a2833f-814c-7057-8e9e-c840e1dc4fb3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/WOqAu32xV14X.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1245,7 +1117,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c892-7f8c-84ad-4d1b951b94f5",
+              "id": "01a2833f-814c-7092-abee-51b8d0e92dec",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/08/08/pw3ESUjk6QNo.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1253,7 +1125,7 @@
               "blockId": null
             },
             {
-              "id": "01a23f15-c893-7323-a66c-3606ec4e666e",
+              "id": "01a2833f-814c-70bc-abea-e645c8ec915a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/03/EuwVcBnTRGem.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1981,7 +1853,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613785867-syh14rmuzj.jpg",
               "sortOrder": 0,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "cf20ec65-24de-424c-b562-0b23ac47d020",
               "category": "roomtype_interior"
             },
@@ -2035,7 +1907,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613786320-fapgq56lz4.jpg",
               "sortOrder": 6,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "cf20ec65-24de-424c-b562-0b23ac47d020",
               "category": "roomtype_interior"
             },
@@ -2044,7 +1916,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613786382-gmba1prnf8.jpg",
               "sortOrder": 7,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "cf20ec65-24de-424c-b562-0b23ac47d020",
               "category": "roomtype_interior"
             },
@@ -2053,7 +1925,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613786404-3l54b4lobz.jpg",
               "sortOrder": 8,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "cf20ec65-24de-424c-b562-0b23ac47d020",
               "category": "roomtype_interior"
             },
@@ -2140,7 +2012,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613787229-r21ttz96xb.jpg",
               "sortOrder": 13,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "9c92fbe2-5d4a-44e5-8d36-d900f3f379ff",
               "category": "roomtype_interior"
             },
@@ -2176,7 +2048,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613787541-fr7bk2060q.jpg",
               "sortOrder": 17,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "9c92fbe2-5d4a-44e5-8d36-d900f3f379ff",
               "category": "roomtype_interior"
             },
@@ -2185,7 +2057,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613787740-eequxdpd5a.jpg",
               "sortOrder": 18,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "9c92fbe2-5d4a-44e5-8d36-d900f3f379ff",
               "category": "roomtype_interior"
             },
@@ -2194,7 +2066,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613787775-98zbm3t3em.jpg",
               "sortOrder": 19,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "9c92fbe2-5d4a-44e5-8d36-d900f3f379ff",
               "category": "roomtype_interior"
             },
@@ -2290,7 +2162,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613788686-xgfwy3rvtp.jpg",
               "sortOrder": 25,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "af152c4b-b4c2-4ffd-94fd-ba92da385a0a",
               "category": "roomtype_interior"
             },
@@ -2317,7 +2189,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613788860-41e808rb7h.jpg",
               "sortOrder": 28,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "af152c4b-b4c2-4ffd-94fd-ba92da385a0a",
               "category": "roomtype_interior"
             },
@@ -2326,7 +2198,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613788964-12tdaqld7e.jpg",
               "sortOrder": 29,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "af152c4b-b4c2-4ffd-94fd-ba92da385a0a",
               "category": "roomtype_interior"
             },
@@ -2449,7 +2321,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613789969-27mbvxk22w.jpg",
               "sortOrder": 38,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "1b20263c-cebe-465d-96b3-d72cf18f44bf",
               "category": "roomtype_interior"
             },
@@ -2467,7 +2339,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613790280-4b2n1bum2k.jpg",
               "sortOrder": 40,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "1b20263c-cebe-465d-96b3-d72cf18f44bf",
               "category": "roomtype_interior"
             },
@@ -2476,7 +2348,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613790370-u71z5pzgga.jpg",
               "sortOrder": 41,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "1b20263c-cebe-465d-96b3-d72cf18f44bf",
               "category": "roomtype_interior"
             },
@@ -2572,7 +2444,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613791014-pvk7ilac9t.jpg",
               "sortOrder": 47,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "133d2676-749f-440e-9544-273000a101e9",
               "category": "roomtype_interior"
             },
@@ -2581,7 +2453,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613791180-5x9bl8qm88.jpg",
               "sortOrder": 48,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "133d2676-749f-440e-9544-273000a101e9",
               "category": "roomtype_interior"
             },
@@ -2590,7 +2462,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0ad4b-3111-7ca3-859d-9cd934332fb7/roomtype_interior/1789613791197-7kfw3e024s.jpg",
               "sortOrder": 49,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "133d2676-749f-440e-9544-273000a101e9",
               "category": "roomtype_interior"
             },
